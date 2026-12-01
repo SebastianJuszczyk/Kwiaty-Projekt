@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Petal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="gora">
+        <a href="index.html" class="logo">
+            <span class="ikona">✿</span> Petal
+        </a>
+        <nav class="menu">
+            <a href="index.html" class="linkKontakt">Strona główna</a>
+        </nav>
+    </header>
+
+    <main class="sekcjaKontakt">
+        <div class="naglowekKontaktu">
+            <h1>Napisz do nas</h1>
+            <p>Zamów bukiet z dostawą lub zapytaj o kwiaty na specjalną okazję.</p>
+        </div>
+
+        <div class="ukladKontaktu">
+            <form class="formularz" action="#" method="post">
+                <fieldset class="ramkaFormularza">
+                        <legend>Formularz zamówienia i kontaktu</legend>
+
+                    <label for="imie">Imie</label>
+                    <input type="text" id="imie" name="name" placeholder="Jan" required>
+
+                    <label for="nazwisko">nazwisko</label>
+                    <input type="text" id="nazwisko" name="nazwisko" placeholder="Kowalski" required>
+
+                    <label for="email">Twój adres e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="jan@kowalski.pl" required>
+
+                    <label for="telefon">Numer telefonu</label>
+                    <input type="tel" id="telefon" name="telefon" placeholder="500 600 700" required>
+
+                    <label for="adres">Adres dostawy</label>
+                    <input type="text" id="adres" name="adres" placeholder="ul. Kwiatowa 12/4, Gliwice">
+
+                    <label for="okazja">Wybierz okazję</label>
+                    <select id="okazja" name="okazja">
+                        <option value="urodziny">Urodziny / Imieniny</option>
+                        <option value="slub">Ślub / Rocznica</option>
+                        <option value="bezOkazji">Bukiet bez okazji</option>
+                        <option value="inne">Inne pytanie</option>
+                    </select>
+
+                    <label for="wiadomosc">Dodatkowe uwagi lub treść bileciku</label>
+                    <textarea id="wiadomosc" name="wiadomosc" rows="4" placeholder="Napisz jakie kolory lubisz lub co wpisać na bileciku..."></textarea>
+
+                    <button type="submit" class="przycisk">Wyślij wiadomość</button>
+                    <button type="reset" id="reset">Usun sie z internetu</button>
+                </fieldset>
+            </form>
+
+            <aside class="daneFirmy">
+                <h2>Nasza kwiaciarnia</h2>
+                <p><strong>Adres:</strong><br>ul. Ogrodowa 24<br>44-100 Gliwice</p>
+                <p><strong>Telefon:</strong><br>+48 500 123 456</p>
+                <p><strong>E-mail:</strong><br>kontakt@petalkwiaty.pl</p>
+                <p><strong>Godziny otwarcia:</strong><br>Poniedziałek – Sobota: 9:00 – 17:00</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="stopka">
+        <p>ul. Ogrodowa 24 · Otwarte Pon–Sob, 9:00–17:00</p>
+        <p>kontakt@petalkwiaty.pl</p>
+    </footer>
+
+</body>
+</html>
